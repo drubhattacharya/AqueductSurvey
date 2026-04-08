@@ -105,17 +105,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
 .nps-option input:checked + label{border-color:var(--gold);background:rgba(201,162,39,.12);color:var(--navy);}
 .nps-labels{display:flex;justify-content:space-between;margin-top:6px;font-size:11px;color:var(--muted);}
 
-/* Knowledge check */
-.kc-option{position:relative;}
-.kc-option input{position:absolute;opacity:0;}
-.kc-option label{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border:1px solid var(--border);border-radius:8px;cursor:pointer;transition:all .15s;font-size:13.5px;line-height:1.5;}
-.kc-option label:hover{border-color:var(--blue);}
-.kc-option input:checked + label{border-color:var(--blue);background:rgba(0,58,122,.06);}
-.kc-option.correct input:checked + label{border-color:var(--green)!important;background:rgba(4,120,87,.08)!important;}
-.kc-option.incorrect input:checked + label{border-color:#B91C1C!important;background:rgba(185,28,28,.06)!important;}
-.kc-letter{width:26px;height:26px;border-radius:50%;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;transition:all .15s;}
-.kc-option input:checked + label .kc-letter{border-color:var(--blue);color:var(--blue);}
-.kc-feedback{margin-top:8px;padding:10px 14px;border-radius:8px;font-size:13px;display:none;}
+
 
 /* Submit section */
 .srv-submit-zone{background:linear-gradient(135deg,var(--navy),#002455);border-radius:14px;padding:28px 28px;text-align:center;margin-top:40px;}
@@ -149,7 +139,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
   </div>
   <h1 class="srv-title">Help us improve <em>Aqueduct</em> for every hospital it serves.</h1>
   <p class="srv-desc">This brief survey covers platform usability, what you learned, and your likelihood to implement. Your feedback directly shapes the next version of the platform.</p>
-  <div class="srv-time-badge">⏱ Estimated time: 8–12 minutes</div>
+  <div class="srv-time-badge">⏱ Estimated time: 5–8 minutes</div>
 </div>
 <div class="srv-progress-wrap"><div class="srv-progress-fill" id="srv-progress"></div></div>
 
@@ -166,7 +156,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     </div>
 
     <div class="srv-q" id="q_role">
-      <div class="srv-q-label">What is your primary role? <span class="srv-required">*</span></div>
+      <div class="srv-q-label">1. What is your primary role? <span class="srv-required">*</span></div>
       <div class="mc-options">
         <div class="mc-option"><input type="radio" name="role" id="role1" value="ceo_president"><label for="role1"><div class="mc-dot"></div>CEO / President</label></div>
         <div class="mc-option"><input type="radio" name="role" id="role2" value="cfo_finance"><label for="role2"><div class="mc-dot"></div>CFO / Finance Leader</label></div>
@@ -182,7 +172,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     </div>
 
     <div class="srv-q" id="q_org_size">
-      <div class="srv-q-label">What best describes your organization?</div>
+      <div class="srv-q-label">2. What best describes your organization?</div>
       <div class="mc-options">
         <div class="mc-option"><input type="radio" name="org_size" id="os1" value="cah"><label for="os1"><div class="mc-dot"></div>Critical Access Hospital (&lt;25 beds)</label></div>
         <div class="mc-option"><input type="radio" name="org_size" id="os2" value="small"><label for="os2"><div class="mc-dot"></div>Small hospital (25–99 beds)</label></div>
@@ -206,7 +196,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     </div>
 
     <div class="srv-q" id="q_u1">
-      <div class="srv-q-label">The overall workflow — from CHNA upload through document generation — was intuitive and easy to follow. <span class="srv-required">*</span></div>
+      <div class="srv-q-label">3. The overall workflow — from CHNA upload through document generation — was intuitive and easy to follow. <span class="srv-required">*</span></div>
       <div class="likert">
         <div class="likert-option"><input type="radio" name="u1" id="u1_1" value="1"><label for="u1_1"><span class="likert-num">1</span><span class="likert-txt">Strongly Disagree</span></label></div>
         <div class="likert-option"><input type="radio" name="u1" id="u1_2" value="2"><label for="u1_2"><span class="likert-num">2</span><span class="likert-txt">Disagree</span></label></div>
@@ -219,7 +209,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     </div>
 
     <div class="srv-q" id="q_u2">
-      <div class="srv-q-label">The step-by-step coaching guidance ("💡 How This Step Works") gave me sufficient context to use each tool effectively. <span class="srv-required">*</span></div>
+      <div class="srv-q-label">4. The step-by-step coaching guidance ("💡 How This Step Works") gave me sufficient context to use each tool effectively. <span class="srv-required">*</span></div>
       <div class="likert">
         <div class="likert-option"><input type="radio" name="u2" id="u2_1" value="1"><label for="u2_1"><span class="likert-num">1</span></label></div>
         <div class="likert-option"><input type="radio" name="u2" id="u2_2" value="2"><label for="u2_2"><span class="likert-num">2</span></label></div>
@@ -232,7 +222,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     </div>
 
     <div class="srv-q" id="q_u3">
-      <div class="srv-q-label">The AI-powered CHNA analysis accurately captured my organization's health priorities and Schedule H gaps.</div>
+      <div class="srv-q-label">5. The AI-powered CHNA analysis accurately captured my organization's health priorities and Schedule H gaps.</div>
       <div class="likert">
         <div class="likert-option"><input type="radio" name="u3" id="u3_1" value="1"><label for="u3_1"><span class="likert-num">1</span></label></div>
         <div class="likert-option"><input type="radio" name="u3" id="u3_2" value="2"><label for="u3_2"><span class="likert-num">2</span></label></div>
@@ -247,7 +237,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     </div>
 
     <div class="srv-q" id="q_u4">
-      <div class="srv-q-label">The ROI calculator produced outputs I could use directly in a board presentation or funder conversation. <span class="srv-required">*</span></div>
+      <div class="srv-q-label">6. The ROI calculator produced outputs I could use directly in a board presentation or funder conversation. <span class="srv-required">*</span></div>
       <div class="likert">
         <div class="likert-option"><input type="radio" name="u4" id="u4_1" value="1"><label for="u4_1"><span class="likert-num">1</span></label></div>
         <div class="likert-option"><input type="radio" name="u4" id="u4_2" value="2"><label for="u4_2"><span class="likert-num">2</span></label></div>
@@ -260,7 +250,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     </div>
 
     <div class="srv-q" id="q_u5">
-      <div class="srv-q-label">The generated documents (CRA memos, grant narratives, ROI summaries) would save my team significant time versus building from scratch. <span class="srv-required">*</span></div>
+      <div class="srv-q-label">7. The generated documents (CRA memos, grant narratives, ROI summaries) would save my team significant time versus building from scratch. <span class="srv-required">*</span></div>
       <div class="likert">
         <div class="likert-option"><input type="radio" name="u5" id="u5_1" value="1"><label for="u5_1"><span class="likert-num">1</span></label></div>
         <div class="likert-option"><input type="radio" name="u5" id="u5_2" value="2"><label for="u5_2"><span class="likert-num">2</span></label></div>
@@ -273,7 +263,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     </div>
 
     <div class="srv-q" id="q_hardest">
-      <div class="srv-q-label">Which step was hardest to understand or use?</div>
+      <div class="srv-q-label">8. Which step was hardest to understand or use?</div>
       <div class="mc-options">
         <div class="mc-option"><input type="radio" name="hardest" id="h0" value="setup"><label for="h0"><div class="mc-dot"></div>Step 00 — Organization Setup</label></div>
         <div class="mc-option"><input type="radio" name="hardest" id="h1" value="chna"><label for="h1"><div class="mc-dot"></div>Step 01 — CHNA Upload &amp; Analysis</label></div>
@@ -288,69 +278,10 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     </div>
   </div>
 
-  <!-- Section 3: Knowledge Check -->
+  <!-- Section 3: Implementation Intent -->
   <div class="srv-section" id="sec3">
     <div class="srv-section-hdr">
       <div class="srv-section-num">3</div>
-      <div>
-        <div class="srv-section-title">Quick Knowledge Check</div>
-        <div class="srv-section-sub">Four questions to help us assess what the platform communicates effectively — and what needs clearer explanation</div>
-      </div>
-    </div>
-
-    <div class="srv-q" id="q_kc1">
-      <div class="srv-q-label">Under IRS 990 Schedule H, which of the following best describes what a tax-exempt hospital must document in its implementation strategy? <span class="srv-required">*</span></div>
-      <div class="mc-options" id="kc1_options">
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc1" id="kc1a" value="a"><label for="kc1a"><div class="mc-dot kc-letter">A</div>Only financial assistance programs for uninsured patients</label></div>
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc1" id="kc1b" value="b"><label for="kc1b"><div class="mc-dot kc-letter">B</div>Any community-facing program, regardless of connection to CHNA findings</label></div>
-        <div class="mc-option kc-option" data-correct="true"><input type="radio" name="kc1" id="kc1c" value="c"><label for="kc1c"><div class="mc-dot kc-letter">C</div>Specific programs that respond to the significant health needs identified in the CHNA, with rationale for any needs not addressed</label></div>
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc1" id="kc1d" value="d"><label for="kc1d"><div class="mc-dot kc-letter">D</div>Spending equal to at least 7% of total operating expenses on community benefit activities</label></div>
-      </div>
-      <div class="kc-feedback" id="kc1_feedback"></div>
-      <div class="srv-error">Please select an answer.</div>
-    </div>
-
-    <div class="srv-q" id="q_kc2">
-      <div class="srv-q-label">What does CRA stand for, and who is regulated by it? <span class="srv-required">*</span></div>
-      <div class="mc-options">
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc2" id="kc2a" value="a"><label for="kc2a"><div class="mc-dot kc-letter">A</div>Community Reinvestment Act — applies to health systems operating in low-income areas</label></div>
-        <div class="mc-option kc-option" data-correct="true"><input type="radio" name="kc2" id="kc2b" value="b"><label for="kc2b"><div class="mc-dot kc-letter">B</div>Community Reinvestment Act — requires federally regulated banks to meet the credit needs of LMI communities in their assessment areas</label></div>
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc2" id="kc2c" value="c"><label for="kc2c"><div class="mc-dot kc-letter">C</div>Community Resource Allocation — a federal grant program for rural health systems</label></div>
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc2" id="kc2d" value="d"><label for="kc2d"><div class="mc-dot kc-letter">D</div>Compliance and Reporting Audit — an IRS audit process for tax-exempt hospitals</label></div>
-      </div>
-      <div class="kc-feedback" id="kc2_feedback"></div>
-      <div class="srv-error">Please select an answer.</div>
-    </div>
-
-    <div class="srv-q" id="q_kc3">
-      <div class="srv-q-label">In the Aqueduct ROI model, which of the following best describes a "transportation-attributable no-show"? <span class="srv-required">*</span></div>
-      <div class="mc-options">
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc3" id="kc3a" value="a"><label for="kc3a"><div class="mc-dot kc-letter">A</div>Any appointment that was missed by a patient who lives more than 10 miles from the hospital</label></div>
-        <div class="mc-option kc-option" data-correct="true"><input type="radio" name="kc3" id="kc3b" value="b"><label for="kc3b"><div class="mc-dot kc-letter">B</div>The share of total no-shows that are attributable to transportation barriers — calculated as: total visits × no-show rate × transportation-attributable share</label></div>
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc3" id="kc3c" value="c"><label for="kc3c"><div class="mc-dot kc-letter">C</div>Any no-show from a Medicaid patient who lacks a vehicle</label></div>
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc3" id="kc3d" value="d"><label for="kc3d"><div class="mc-dot kc-letter">D</div>The total number of no-shows minus the number of patients who rescheduled within 30 days</label></div>
-      </div>
-      <div class="kc-feedback" id="kc3_feedback"></div>
-      <div class="srv-error">Please select an answer.</div>
-    </div>
-
-    <div class="srv-q" id="q_kc4">
-      <div class="srv-q-label">Which of the following NEMT program structures provides the STRONGEST protection under the OIG Safe Harbor for transportation? <span class="srv-required">*</span></div>
-      <div class="mc-options">
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc4" id="kc4a" value="a"><label for="kc4a"><div class="mc-dot kc-letter">A</div>A program that offers transportation to any patient who requests it, regardless of appointment status</label></div>
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc4" id="kc4b" value="b"><label for="kc4b"><div class="mc-dot kc-letter">B</div>A program where drivers are allowed to discuss other hospital services with patients during rides</label></div>
-        <div class="mc-option kc-option" data-correct="true"><input type="radio" name="kc4" id="kc4c" value="c"><label for="kc4c"><div class="mc-dot kc-letter">C</div>A program targeting LMI / HPSA patients, linked to pre-scheduled appointments, offered free of charge, with no marketing language and no steering to specific services</label></div>
-        <div class="mc-option kc-option" data-correct="false"><input type="radio" name="kc4" id="kc4d" value="d"><label for="kc4d"><div class="mc-dot kc-letter">D</div>A program funded entirely by the hospital with no bank or foundation co-investment</label></div>
-      </div>
-      <div class="kc-feedback" id="kc4_feedback"></div>
-      <div class="srv-error">Please select an answer.</div>
-    </div>
-  </div>
-
-  <!-- Section 4: Implementation Intent -->
-  <div class="srv-section" id="sec4">
-    <div class="srv-section-hdr">
-      <div class="srv-section-num">4</div>
       <div>
         <div class="srv-section-title">Implementation Intent</div>
         <div class="srv-section-sub">Your likelihood to put these tools into practice</div>
@@ -358,7 +289,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     </div>
 
     <div class="srv-q" id="q_likely">
-      <div class="srv-q-label">How likely are you to use Aqueduct outputs (documents, ROI models, or funder research) in an actual funding conversation or application within the next 6 months? <span class="srv-required">*</span></div>
+      <div class="srv-q-label">9. How likely are you to use Aqueduct outputs (documents, ROI models, or funder research) in an actual funding conversation or application within the next 6 months? <span class="srv-required">*</span></div>
       <div class="likert">
         <div class="likert-option"><input type="radio" name="likely" id="l1" value="1"><label for="l1"><span class="likert-num">1</span></label></div>
         <div class="likert-option"><input type="radio" name="likely" id="l2" value="2"><label for="l2"><span class="likert-num">2</span></label></div>
@@ -371,7 +302,7 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     </div>
 
     <div class="srv-q" id="q_barrier">
-      <div class="srv-q-label">What is the single biggest barrier to implementing an NEMT program at your organization? <span class="srv-required">*</span></div>
+      <div class="srv-q-label">10. What is the single biggest barrier to implementing an NEMT program at your organization? <span class="srv-required">*</span></div>
       <div class="mc-options">
         <div class="mc-option"><input type="radio" name="barrier" id="b1" value="funding"><label for="b1"><div class="mc-dot"></div>Securing external funding (bank / foundation / grant)</label></div>
         <div class="mc-option"><input type="radio" name="barrier" id="b2" value="board_approval"><label for="b2"><div class="mc-dot"></div>Getting board / executive approval</label></div>
@@ -401,9 +332,9 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
   </div>
 
   <!-- Section 5: Open Feedback -->
-  <div class="srv-section" id="sec5">
+  <div class="srv-section" id="sec4">
     <div class="srv-section-hdr">
-      <div class="srv-section-num">5</div>
+      <div class="srv-section-num">4</div>
       <div>
         <div class="srv-section-title">Open Feedback</div>
         <div class="srv-section-sub">Two questions where your unfiltered input matters most</div>
@@ -426,9 +357,9 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
   </div>
 
   <!-- Section 6: NPS -->
-  <div class="srv-section" id="sec6">
+  <div class="srv-section" id="sec5">
     <div class="srv-section-hdr">
-      <div class="srv-section-num">6</div>
+      <div class="srv-section-num">5</div>
       <div>
         <div class="srv-section-title">Net Promoter Score</div>
         <div class="srv-section-sub">One final question</div>
@@ -467,18 +398,14 @@ body{margin:0;padding:0;background:var(--bg);font-family:'DM Sans',system-ui,san
     <div class="srv-ty-icon">✅</div>
     <div class="srv-ty-title">Your feedback has been recorded.</div>
     <p class="srv-ty-sub">Thank you for helping make Aqueduct more useful for every hospital working to connect community health need with sustainable funding. Your responses have been saved to this browser session.</p>
-    <div style="margin-top:24px;background:rgba(201,162,39,.08);border:1px solid rgba(201,162,39,.2);border-radius:10px;padding:16px 20px;text-align:left;max-width:480px;margin:24px auto 0;">
-      <div style="font-weight:700;color:var(--navy);font-size:14px;margin-bottom:8px;">Your Knowledge Check Results:</div>
-      <div id="kc-summary" style="font-size:13px;color:var(--muted);line-height:1.75;"></div>
-    </div>
-  </div>
+  </div><!-- /srv-thankyou -->
 
 </div><!-- /srv-body -->
 
 <script>
 // Progress tracking
 function updateProgress() {
-  var required = ['role','u1','u2','u4','u5','likely','barrier','kc1','kc2','kc3','kc4','nps'];
+  var required = ['role','u1','u2','u4','u5','likely','barrier','nps'];
   var answered = 0;
   required.forEach(function(name) {
     var checked = document.querySelector('input[name="'+name+'"]:checked');
@@ -505,54 +432,7 @@ function updateCharCount(textarea, counterId, max) {
   if (count > max) textarea.value = textarea.value.substring(0, max);
 }
 
-// Knowledge check feedback
-document.querySelectorAll('.kc-option input[type=radio]').forEach(function(input) {
-  input.addEventListener('change', function() {
-    var qNum = this.name; // e.g. "kc1"
-    var allOptions = document.querySelectorAll('input[name="'+qNum+'"]');
-    var selectedOption = this.closest('.kc-option');
-    var isCorrect = selectedOption.getAttribute('data-correct') === 'true';
-    var feedbackEl = document.getElementById(qNum + '_feedback');
 
-    allOptions.forEach(function(inp) {
-      inp.closest('.kc-option').classList.remove('correct','incorrect');
-    });
-    selectedOption.classList.add(isCorrect ? 'correct' : 'incorrect');
-
-    if (feedbackEl) {
-      feedbackEl.style.display = 'block';
-      feedbackEl.style.background = isCorrect ? 'rgba(4,120,87,.08)' : 'rgba(185,28,28,.05)';
-      feedbackEl.style.border = '1px solid ' + (isCorrect ? 'rgba(4,120,87,.2)' : 'rgba(185,28,28,.2)');
-      feedbackEl.style.color = isCorrect ? '#047857' : '#B91C1C';
-
-      var messages = {
-        kc1: {
-          correct: '✓ Correct. Schedule H implementation strategy must specifically address CHNA-identified significant health needs — a direct link to identified needs, not just general community activities.',
-          incorrect: '✗ The correct answer is C. Schedule H requires specific programs that respond to CHNA-identified significant needs, with documented rationale for any needs not addressed. Generic community activities without CHNA linkage create compliance risk.'
-        },
-        kc2: {
-          correct: '✓ Correct. The Community Reinvestment Act requires federally-regulated depository institutions to meet the credit and community development needs of the LMI areas where they operate — creating a funding compliance incentive that aligns with hospital NEMT programs.',
-          incorrect: '✗ The correct answer is B. CRA is a federal banking law that requires regulated banks to demonstrate community investment in their assessment areas — creating a strong incentive for banks to fund hospital NEMT programs serving LMI patients.'
-        },
-        kc3: {
-          correct: '✓ Correct. The formula is: Annual visits × No-show rate × Transportation-attributable share = Transportation-attributable no-shows. This three-step calculation isolates only the no-shows that an NEMT program can actually address.',
-          incorrect: '✗ The correct answer is B. Transportation-attributable no-shows = Total visits × No-show rate × Transportation-attributable share (typically 25–35% per the literature). This calculation is the foundation of the entire ROI model.'
-        },
-        kc4: {
-          correct: '✓ Correct. The 2016 OIG Safe Harbor for transportation provides the strongest protection when: (1) patients are LMI or in an HPSA, (2) trips are linked to pre-scheduled appointments, (3) transportation is free to the patient, and (4) no marketing or steering occurs.',
-          incorrect: '✗ The correct answer is C. The OIG Safe Harbor for transportation specifically protects programs targeting LMI/HPSA patients, linked to scheduled appointments, offered at no charge, with no marketing language and no steering to specific services.'
-        }
-      };
-
-      var msg = messages[qNum];
-      feedbackEl.textContent = msg ? (isCorrect ? msg.correct : msg.incorrect) : (isCorrect ? '✓ Correct!' : '✗ That\'s not quite right — review the platform coaching bars for the correct answer.');
-    }
-
-    updateProgress();
-  });
-});
-
-// Validate required fields
 function validateForm() {
   var required = [
     {name:'role', type:'radio', qId:'q_role'},
@@ -562,10 +442,6 @@ function validateForm() {
     {name:'u5', type:'radio', qId:'q_u5'},
     {name:'likely', type:'radio', qId:'q_likely'},
     {name:'barrier', type:'radio', qId:'q_barrier'},
-    {name:'kc1', type:'radio', qId:'q_kc1'},
-    {name:'kc2', type:'radio', qId:'q_kc2'},
-    {name:'kc3', type:'radio', qId:'q_kc3'},
-    {name:'kc4', type:'radio', qId:'q_kc4'},
     {name:'nps', type:'radio', qId:'q_nps'},
     {name:'best', type:'textarea', qId:'q_best'}
   ];
@@ -608,7 +484,7 @@ function submitSurvey() {
   var answers = {};
 
   // Collect all radio selections
-  ['role','org_size','u1','u2','u3','u4','u5','hardest','likely','barrier','kc1','kc2','kc3','kc4','nps'].forEach(function(name) {
+  ['role','org_size','u1','u2','u3','u4','u5','hardest','likely','barrier','nps'].forEach(function(name) {
     var checked = document.querySelector('input[name="'+name+'"]:checked');
     if (checked) answers[name] = checked.value;
   });
@@ -625,26 +501,6 @@ function submitSurvey() {
   // Store locally
   answers.timestamp = new Date().toISOString();
   try { localStorage.setItem('aq_survey_response', JSON.stringify(answers)); } catch(e) {}
-
-  // Knowledge check summary
-  var kcCorrect = 0;
-  var kcTotal = 4;
-  ['kc1','kc2','kc3','kc4'].forEach(function(q) {
-    var sel = document.querySelector('input[name="'+q+'"]:checked');
-    if (sel) {
-      var opt = sel.closest('.kc-option');
-      if (opt && opt.getAttribute('data-correct') === 'true') kcCorrect++;
-    }
-  });
-
-  var kcSummaryEl = document.getElementById('kc-summary');
-  if (kcSummaryEl) {
-    kcSummaryEl.innerHTML = 'You answered <strong>' + kcCorrect + ' of ' + kcTotal + '</strong> knowledge check questions correctly.<br>' +
-      (kcCorrect === 4 ? '🎉 Perfect score — you have a strong command of the core regulatory and financial frameworks.' :
-       kcCorrect >= 3 ? '✓ Strong performance. Review the coaching bars in Steps 01 and 04 to reinforce the areas you missed.' :
-       kcCorrect >= 2 ? '📚 Good start. We recommend reviewing the Step 02 Funding Landscape and Step 01 CHNA coaching bars before your next funder conversation.' :
-       '📚 The regulatory frameworks are complex — revisit the coaching bars throughout the platform and the Executive Training modules for a deeper grounding.');
-  }
 
   // Show thank you
   document.getElementById('submit-zone').style.display = 'none';
